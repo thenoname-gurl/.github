@@ -4,7 +4,7 @@
 
 # Who am I?
 
-I am a silly 16 year old (soon 17) high schooler who lives on Earth, just like you do! I love sleeping and doing crazy projects—one of them is my hosting company EclipseSystems under Misiu LLC (https://ecli.app/).
+I am a silly high schooler who lives on Earth, just like you do! I love sleeping and doing crazy projects—one of them is my hosting company EclipseSystems under Misiu LLC (https://ecli.app/).
 <br>I absolutely adore messing around with systems and breaking them!  
 
 I also kind of enjoy playing osu!, ethical hacking, coding, and managing my homelab.
